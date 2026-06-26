@@ -1,11 +1,7 @@
-=======
+#habilidades{
+padding:20px;
+background-color:#f5f5f5;
 }
 
-#contacto{
-background-color:#333;
-color:white;
-text-align:center;
-padding:15px;
-margin-top:20px;
->>>>>>> release/v1.1.0
-}
+#habilidades ul{
+padding-left:20px;
